@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Privacy Policy for Aron Interior Studio, a private-use application currently in development.">
+    <meta name="theme-color" content="#eee5d8">
+    <title>Privacy Policy — Aron Interior Studio</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Aron Interior Studio home">
+        <span class="wordmark-mark" aria-hidden="true">A</span>
+        <span>Aron Interior Studio</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a aria-current="page" href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <main id="main" class="policy-page">
+      <header class="policy-hero">
+        <p class="eyebrow">Last updated: 6 December 2026</p>
+        <h1>Privacy Policy</h1>
+        <p>
+          This policy explains the current and planned data practices of Aron
+          Interior Studio, a personal-use application that is still in development.
+        </p>
+      </header>
+
+      <div class="policy-layout">
+        <aside aria-label="Policy summary">
+          <p class="section-label">At a glance</p>
+          <p>No Pinterest account is currently connected, and no Pinterest API data is currently collected or processed by the application.</p>
+          <p>The application is intended only for its owner, not for members of the public.</p>
+        </aside>
+
+        <article class="policy-content">
+          <section aria-labelledby="scope">
+            <h2 id="scope">1. Scope and operator</h2>
+            <p>
+              Aron Interior Studio is being developed as a local, private-use tool
+              for one owner. It is not intended to provide services to other users
+              or to connect to third-party Pinterest accounts.
+            </p>
+            <p>
+              The operator and data controller is <strong>Varga Áron</strong>. Questions
+              about this policy or the planned processing can be sent to
+              <a href="mailto:varga.aron1417@gmail.com">varga.aron1417@gmail.com</a>.
+            </p>
+          </section>
+
+          <section aria-labelledby="current">
+            <h2 id="current">2. Current data processing</h2>
+            <p>
+              The project is currently a static informational website and a local
+              development repository. The website contains no account system,
+              analytics, advertising, tracking pixels, contact form, cookies, or
+              Pinterest API integration.
+            </p>
+            <p>
+              The application does not currently request Pinterest authorization,
+              receive OAuth credentials, access Pinterest account information, or
+              publish content. Standard technical request logs may be processed by
+              the hosting provider as part of delivering the website; those
+              logs are governed by that provider's own terms and privacy practices.
+            </p>
+          </section>
+
+          <section aria-labelledby="planned">
+            <h2 id="planned">3. Planned Pinterest API data processing</h2>
+            <p>
+              If development proceeds and Pinterest authorizes API access, the
+              application is intended to use the official Pinterest API solely for
+              the owner's Pinterest Business account. The planned purposes are to
+              identify owner-selected boards, prepare owner-reviewed Pins, publish
+              or schedule those Pins, and confirm the result of requested actions.
+            </p>
+            <p>Depending on the permissions approved and actually needed, the application may process:</p>
+            <ul>
+              <li>basic information identifying the authorized Pinterest account;</li>
+              <li>board identifiers, board names, and related board metadata;</li>
+              <li>Pin identifiers, titles, descriptions, links, media references, publication status, and related metadata;</li>
+              <li>the owner's publishing choices and locally maintained schedule; and</li>
+              <li>OAuth authorization data, access tokens, and refresh tokens required to make authorized API requests.</li>
+            </ul>
+            <p>
+              Access would be limited to the minimum permissions required for the
+              chosen functions. The application will not request the owner's Pinterest
+              password or session cookies, sell API data, or share API data for
+              advertising or unrelated purposes.
+            </p>
+          </section>
+
+          <section aria-labelledby="authorization">
+            <h2 id="authorization">4. OAuth authorization and credential security</h2>
+            <p>
+              The planned connection will use Pinterest's OAuth authorization flow.
+              The owner will review the requested permissions and authorize access
+              through Pinterest. API credentials and access or refresh tokens are
+              planned to be stored only in protected local configuration outside the
+              public repository, never embedded in the public website or committed to Git.
+            </p>
+            <p>
+              Specific storage, encryption, file-permission, rotation, and incident-response
+              controls have not yet been implemented. This policy will be updated to
+              describe the controls actually in use before OAuth access is enabled.
+            </p>
+          </section>
+
+          <section aria-labelledby="retention">
+            <h2 id="retention">5. Data retention and deletion</h2>
+            <p>
+              No Pinterest API data is currently retained. When implemented, OAuth
+              credentials will be kept only while the owner chooses to keep the
+              account connected. Local schedule data and records of requested Pin
+              actions will be retained only as long as needed for the private workflow
+              or until the owner deletes them.
+            </p>
+            <p>
+              The final retention periods and deletion procedure have not yet been
+              implemented. Before API use begins, the application will define a local
+              deletion process covering credentials, cached board or Pin data, schedules,
+              and other locally stored API-derived information. Data already held by
+              Pinterest is controlled through the owner's Pinterest account and Pinterest's policies.
+            </p>
+          </section>
+
+          <section aria-labelledby="third-parties">
+            <h2 id="third-parties">6. Third-party services</h2>
+            <p>The project currently or potentially relies on the following independent services:</p>
+            <ul>
+              <li><strong>GitHub Pages</strong> hosts this public static website and may process standard request information when a visitor loads a page.</li>
+              <li><strong>OpenAI</strong> tools are planned to assist with creating original interior imagery and editorial text. Pinterest account credentials and API tokens are not intended to be supplied for content generation.</li>
+              <li><strong>Pinterest</strong> will process account, board, Pin, authorization, and publishing information under its own terms and privacy policy if API access is later enabled.</li>
+            </ul>
+            <p>No paid hosting, advertising platform, analytics provider, or data broker is used by this static website.</p>
+          </section>
+
+          <section aria-labelledby="revocation">
+            <h2 id="revocation">7. Revoking access</h2>
+            <p>
+              Once OAuth is implemented, the owner will be able to revoke the application's
+              access through the relevant Pinterest account settings. The owner will also
+              be able to stop the local application and delete its locally stored credentials.
+              Revocation will prevent new authorized API requests, but it does not by itself
+              delete content already published to Pinterest; that content can be managed in
+              the Pinterest account.
+            </p>
+          </section>
+
+          <section aria-labelledby="contact">
+            <h2 id="contact">8. Contact</h2>
+            <p>
+              <strong>Operator / Data Controller:</strong> Varga Áron<br>
+              <strong>Application:</strong> Aron Interior Studio<br>
+              <strong>Email:</strong>
+              <a href="mailto:varga.aron1417@gmail.com">varga.aron1417@gmail.com</a>
+            </p>
+          </section>
+
+          <section aria-labelledby="changes">
+            <h2 id="changes">9. Changes to this policy</h2>
+            <p>
+              This policy will be revised as the application is developed, particularly
+              before any OAuth authorization or Pinterest API processing begins. The date
+              at the top of the page will show the latest revision.
+            </p>
+          </section>
+
+          <section aria-labelledby="references">
+            <h2 id="references">10. Official references</h2>
+            <ul class="reference-list">
+              <li><a href="https://developers.pinterest.com/docs/getting-started/connect-app/">Pinterest — Connect app</a></li>
+              <li><a href="https://developers.pinterest.com/docs/getting-started/set-up-authentication-and-authorization/">Pinterest — Authentication and authorization</a></li>
+              <li><a href="https://developers.pinterest.com/docs/key-concepts/best-practices/">Pinterest — Developer best practices</a></li>
+              <li><a href="https://policy.pinterest.com/en-gb/developer-guidelines">Pinterest — Developer Guidelines</a></li>
+            </ul>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2026 Aron Interior Studio</span>
+      <span>Operated by Varga Áron · Personal-use project in development</span>
+      <a href="index.html">Home</a>
+    </footer>
+  </body>
+</html>
